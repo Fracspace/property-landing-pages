@@ -365,24 +365,6 @@ export default function HomePage() {
                 maxWidth: 380,
               }}
             >
-              <span style={{ display: "flex", alignItems: "center", gap: 10 }}>
-                <span
-                  style={{
-                    fontSize: 11,
-                    letterSpacing: ".2em",
-                    textTransform: "uppercase",
-                    color: "#545E59",
-                    fontWeight: 600,
-                  }}
-                >
-                  An offering by
-                </span>
-                <img
-                  src="/assets/638d62eb90b263fab1d076ada54d5960.png"
-                  alt="Fracspace"
-                  style={{ height: 22, width: "auto", display: "block" }}
-                />
-              </span>
               <p
                 style={{
                   margin: 0,
