@@ -76,20 +76,42 @@ const SPACES = [
   },
 ];
 
-const PRESS: { name: string; style: React.CSSProperties }[] = [
-  { name: "Deccan Chronicle", style: { fontFamily: "Georgia, serif", fontSize: 18, fontWeight: 700 } },
+const PRESS = [
+  {
+    name: "Deccan Chronicle",
+    src: "/assets/press/deccan-chronicle.png",
+    href: "https://www.deccanchronicle.com/general/fracspace-revolutionizes-real-estate-ownership-with-mobile-app-897133",
+  },
   {
     name: "The Enterprise World",
-    style: { fontFamily: "Georgia, serif", fontSize: 16, fontWeight: 700, fontStyle: "italic" },
+    src: "/assets/press/enterprise-world.png",
+    href: "https://theenterpriseworld.com/unnath-reddy-a-visionary-leader-reforming/",
   },
-  { name: "ET Now", style: { fontFamily: "var(--mont)", fontSize: 19, fontWeight: 800 } },
   {
-    name: "ET EDGE INSIGHTS",
-    style: { fontFamily: "var(--mont)", fontSize: 15, fontWeight: 800, letterSpacing: "0.04em" },
+    name: "ET Now",
+    src: "/assets/press/et-now.png",
+    href: "https://www.youtube.com/watch?v=Z1JVsH6AwDI",
   },
-  { name: "Bizz Buzz", style: { fontFamily: "Georgia, serif", fontSize: 18, fontWeight: 700 } },
-  { name: "Entrepreneur", style: { fontFamily: "Georgia, serif", fontSize: 17, fontWeight: 700 } },
-  { name: "Around Telugu", style: { fontFamily: "var(--mont)", fontSize: 15, fontWeight: 800 } },
+  {
+    name: "ET Edge Insights",
+    src: "/assets/press/et-insights.png",
+    href: "https://etedge-insights.com/in-focus/trending/fracspace-launches-in-app-features-for-interiors-and-real-estate-enthusiasts-in-hyderabad-and-bangalore/",
+  },
+  {
+    name: "Bizz Buzz",
+    src: "/assets/press/bizz-buzz.png",
+    href: "https://www.bizzbuzz.news/industry/fracspace-allows-fractional-ownership-of-properties-1212346",
+  },
+  {
+    name: "Entrepreneurs Today",
+    src: "/assets/press/entrepreneur.png",
+    href: "https://entrepreneurstoday.in/unnath-reddys-fracspace-revolutionizing-real-estate-investment-and-empowering-dreams/",
+  },
+  {
+    name: "Around Telugu",
+    src: "/assets/press/around-telugu.png",
+    href: "https://youtu.be/DMCjEC1BQQE",
+  },
 ];
 
 const STEPS = [
@@ -1046,20 +1068,18 @@ export default function HomePage() {
             <span className="eyebrow" style={{ color: "#8D9BB5" }}>
               As featured in
             </span>
-            <ul
-              style={{
-                listStyle: "none",
-                margin: 0,
-                padding: 0,
-                display: "grid",
-                gridTemplateColumns: "repeat(auto-fit, minmax(150px, 1fr))",
-                borderTop: "1px solid rgba(255,255,255,0.12)",
-                borderLeft: "1px solid rgba(255,255,255,0.12)",
-              }}
-            >
+            <ul className="press-grid">
               {PRESS.map((item) => (
-                <li key={item.name} className="press-item" style={item.style}>
-                  {item.name}
+                <li key={item.name}>
+                  <a
+                    href={item.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="press-card"
+                    aria-label={`Read about Fracspace in ${item.name} (opens in a new tab)`}
+                  >
+                    <img src={item.src} alt={item.name} loading="lazy" decoding="async" />
+                  </a>
                 </li>
               ))}
             </ul>
