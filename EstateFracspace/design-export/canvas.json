@@ -1,0 +1,151 @@
+{
+  "artboards": [
+    {
+      "file": "Main.dc.html",
+      "x": 0,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Fracspace Estate — Landing page",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version2.dc.html",
+      "x": 2031,
+      "y": 0,
+      "w": 1495,
+      "h": 7115,
+      "title": "Version 2 — landing page from the brochure",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version3.dc.html",
+      "x": 3606,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 3 — gradient landing page",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version3-Mobile.dc.html",
+      "x": 5126,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 3 — mobile (390px)",
+      "is_interactive": true
+    },
+    {
+      "file": "Version4.dc.html",
+      "x": 5596,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 4 — creative",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version4-Mobile.dc.html",
+      "x": 7116,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 4 — mobile (390px)",
+      "is_interactive": true
+    },
+    {
+      "file": "Version5.dc.html",
+      "x": 7586,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 5 — dark blue",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version5-Mobile.dc.html",
+      "x": 9106,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 5 — mobile (390px)",
+      "is_interactive": true
+    },
+    {
+      "file": "Version6.dc.html",
+      "x": 9576,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 6 — full-screen scroll",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version6-Mobile.dc.html",
+      "x": 11096,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 6 — mobile (390px)",
+      "is_interactive": true
+    },
+    {
+      "file": "Version7.dc.html",
+      "x": 11566,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 7 — premium hero",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version7-Mobile.dc.html",
+      "x": 13086,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 7 — mobile (390px)",
+      "is_interactive": true
+    },
+    {
+      "file": "Version8.dc.html",
+      "x": 13556,
+      "y": 0,
+      "w": 1440,
+      "h": 8000,
+      "title": "Version 8 — video hero",
+      "expand": "fill",
+      "is_interactive": true
+    },
+    {
+      "file": "Version8-Mobile.dc.html",
+      "x": 15076,
+      "y": 0,
+      "w": 390,
+      "h": 8000,
+      "title": "Version 8 — mobile (390px)",
+      "is_interactive": true
+    }
+  ],
+  "annotations": [
+    {
+      "id": "prelaunch",
+      "x": 1540,
+      "y": 0,
+      "w": 440,
+      "text": "Fix before launch\n\n1. Location: copy says Timmapur near Shadnagar, but coordinates point to Shankarpally (West Hyd). Confirm before publishing.\n2. Zoned R1 Residential vs commercial stays/events: prepare a licence / permitted-use answer.\n3. Income is shared in proportion to fractions held (listing says 'equally').\n4. Confirm: booking refund policy, lock-in years, owner-stay nights, payment schedule, when pre-possession returns start, fee structure, drive times.\n5. Renders are labelled 'Artist's impression' until real photos exist.\n6. OTP is simulated in this prototype: any 6-digit code verifies. Wire to your SMS/OTP provider.",
+      "fill": "orange"
+    }
+  ],
+  "launch": {
+    "view": "canvas"
+  }
+}
