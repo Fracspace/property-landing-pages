@@ -1604,26 +1604,26 @@ export default function HomePage() {
                 share of luxury properties and unique real estate projects.
               </p>
               <div style={{ display: "flex", gap: 12 }}>
-                <a href="#" aria-label="Fracspace on Instagram" className="social-btn">
+                <a href="https://www.instagram.com/fracspace/" target="_blank" rel="noopener noreferrer" aria-label="Fracspace on Instagram" className="social-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8">
                     <rect x="3" y="3" width="18" height="18" rx="5" />
                     <circle cx="12" cy="12" r="4" />
                     <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
                   </svg>
                 </a>
-                <a href="#" aria-label="Fracspace on Facebook" className="social-btn">
+                <a href="https://www.facebook.com/p/Fracspace-100085853381915/?_rdr" target="_blank" rel="noopener noreferrer" aria-label="Fracspace on Facebook" className="social-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                     <circle cx="12" cy="12" r="9" />
                     <path d="M13.5 21v-7.5H16M13.5 13.5V10a1.5 1.5 0 0 1 1.5-1.5h1.5M10.5 13.5h3" />
                   </svg>
                 </a>
-                <a href="https://wa.me/919880626111" aria-label="Chat with Fracspace on WhatsApp" className="social-btn">
+                <a href="https://api.whatsapp.com/send/?phone=919880626111&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Fracspace on WhatsApp" className="social-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round">
                     <path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z" />
                     <path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 .8a4 4 0 0 1-1.8-1.8l.8-1-1-2z" />
                   </svg>
                 </a>
-                <a href="#" aria-label="Fracspace on YouTube" className="social-btn">
+                <a href="https://www.youtube.com/@FracspaceLimited" target="_blank" rel="noopener noreferrer" aria-label="Fracspace on YouTube" className="social-btn">
                   <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinejoin="round">
                     <rect x="2.5" y="5.5" width="19" height="13" rx="4" />
                     <path d="M10 9.5v5l4.5-2.5z" fill="currentColor" />
@@ -1655,10 +1655,9 @@ export default function HomePage() {
             </div>
             <nav aria-label="Legal" style={{ display: "flex", flexDirection: "column", gap: 16 }}>
               <h2 className="footer-heading">Legal</h2>
-              <a href="#" className="footer-link">Terms of service</a>
-              <a href="#" className="footer-link">Privacy policy</a>
-              <a href="#" className="footer-link">Refund policy</a>
-              <a href="#" className="footer-link">Cookie settings</a>
+              <a href="https://www.fracspace.com/termsofuse/" target="_blank" rel="noopener noreferrer" className="footer-link">Terms of service</a>
+              <a href="https://www.fracspace.com/privacypolicy/" target="_blank" rel="noopener noreferrer" className="footer-link">Privacy policy</a>
+              <a href="https://www.fracspace.com/refundpolicy/" target="_blank" rel="noopener noreferrer" className="footer-link">Refund policy</a>
             </nav>
           </div>
           <div style={{ paddingTop: 28, borderTop: "1px solid rgba(255,255,255,0.12)", textAlign: "center" }}>
