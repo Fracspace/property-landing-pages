@@ -996,7 +996,12 @@ export default function HomePage() {
                 company recognised by Forbes India and featured across leading publications.
               </p>
             </div>
-            <div
+            <a
+              href="https://images.news18.com/ms/prod/forbesindia/Fracspace_01a7eb15b7.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Forbes India DGEMS 2024: Fracspace recognised among the fastest 200 companies (opens the PDF in a new tab)"
+              className="forbes-card"
               style={{
                 flex: "0 1 420px",
                 minWidth: 0,
@@ -1006,6 +1011,7 @@ export default function HomePage() {
                 padding: "18px 22px",
                 borderRadius: 20,
                 background: "#FFFFFF",
+                textDecoration: "none",
               }}
             >
               <div
@@ -1062,7 +1068,7 @@ export default function HomePage() {
                   Recognised among the fastest 200 companies
                 </span>
               </div>
-            </div>
+            </a>
           </div>
           <div style={{ display: "flex", flexDirection: "column", gap: 16 }}>
             <span className="eyebrow" style={{ color: "#8D9BB5" }}>

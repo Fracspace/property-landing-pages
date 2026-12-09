@@ -506,6 +506,20 @@ details[open] .faq-plus {
 
 /* ---------- Press ---------- */
 
+.forbes-card {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.forbes-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px -14px rgba(3, 7, 30, 0.75);
+}
+
+.forbes-card:focus-visible {
+  outline: 2px solid #9dbbff;
+  outline-offset: 3px;
+}
+
 .press-grid {
   list-style: none;
   margin: 0;
