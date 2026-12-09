@@ -164,8 +164,64 @@ const RING_DOTS = Array.from({ length: TOTAL_FRACS }, (_, i) => {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-const MARQUEE_SEP = "sep";
-const MARQUEE_WORDS = ["OWN", "STAY", MARQUEE_SEP, "EARN", "RELAX", MARQUEE_SEP, "HOST", "ENJOY", MARQUEE_SEP];
+const MOMENT_ICON_PROPS = {
+  width: 18,
+  height: 18,
+  viewBox: "0 0 24 24",
+  fill: "none",
+  stroke: "currentColor",
+  strokeWidth: 1.5,
+  strokeLinecap: "round" as const,
+  strokeLinejoin: "round" as const,
+  "aria-hidden": true,
+};
+
+const MOMENTS = [
+  {
+    tag: "Escape",
+    title: "Slow weekends",
+    text: "Long breakfasts, lazy afternoons by the pool",
+    icon: (
+      <svg {...MOMENT_ICON_PROPS}>
+        <path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z" />
+      </svg>
+    ),
+  },
+  {
+    tag: "Celebrate",
+    title: "Private celebrations",
+    text: "Birthdays and weddings for 50 to 100 guests",
+    icon: (
+      <svg {...MOMENT_ICON_PROPS}>
+        <path d="M8 3h8l-.6 6.2A3.4 3.4 0 0 1 12 12.3a3.4 3.4 0 0 1-3.4-3.1L8 3z" />
+        <path d="M12 12.3V20M8.5 20h7" />
+      </svg>
+    ),
+  },
+  {
+    tag: "Relax",
+    title: "Evenings with friends",
+    text: "Music, the bar and conversations that run late",
+    icon: (
+      <svg {...MOMENT_ICON_PROPS}>
+        <circle cx="9" cy="8" r="3" />
+        <path d="M3.5 19a5.5 5.5 0 0 1 11 0" />
+        <path d="M15.5 5.2a3 3 0 0 1 0 5.6M17.5 14a5.5 5.5 0 0 1 3 5" />
+      </svg>
+    ),
+  },
+  {
+    tag: "Gather",
+    title: "Team offsites",
+    text: "A private estate for your next leadership retreat",
+    icon: (
+      <svg {...MOMENT_ICON_PROPS}>
+        <rect x="3.5" y="7.5" width="17" height="12" rx="2.5" />
+        <path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5" />
+      </svg>
+    ),
+  },
+];
 
 export default function HomePage() {
   return (
@@ -368,41 +424,52 @@ export default function HomePage() {
         </span>
       </section>
 
-      {/* MARQUEE */}
-      <div
-        aria-hidden="true"
-        style={{ padding: "clamp(48px, 6vw, 80px) 0 clamp(32px, 4vw, 48px)", overflow: "hidden" }}
+      {/* MOMENTS */}
+      <section
+        aria-labelledby="moments-heading"
+        style={{ padding: "clamp(56px, 7vw, 96px) 24px clamp(48px, 6vw, 80px)" }}
       >
-        <div
-          className="v4-marquee"
-          style={{
-            display: "flex",
-            gap: 48,
-            alignItems: "center",
-            width: "max-content",
-            fontFamily: "var(--mont)",
-            fontSize: "clamp(48px, 7vw, 104px)",
-            fontWeight: 800,
-            letterSpacing: "-0.02em",
-            lineHeight: 1,
-            whiteSpace: "nowrap",
-          }}
-        >
-          {[...MARQUEE_WORDS, ...MARQUEE_WORDS].map((word, i) =>
-            word === MARQUEE_SEP ? (
-              <span key={i} className="marquee-sep" />
-            ) : (
-              <span
-                key={i}
-                className={(i % 9) % 3 === 1 ? "marquee-outline" : undefined}
-                style={(i % 9) % 3 === 1 ? undefined : { color: "#FFFFFF" }}
-              >
-                {word}
-              </span>
-            ),
-          )}
+        <div style={{ maxWidth: 1240, margin: "0 auto" }}>
+          <h2
+            id="moments-heading"
+            style={{
+              margin: "0 0 clamp(32px, 4vw, 48px)",
+              fontFamily: "var(--serif)",
+              fontWeight: 400,
+              fontSize: "clamp(34px, 4.2vw, 54px)",
+              lineHeight: 1.1,
+              color: "#E6ECF5",
+            }}
+          >
+            Made for moments <em style={{ color: "#9DBBFF" }}>like these.</em>
+          </h2>
+          <ul className="moments-grid">
+            {MOMENTS.map((m) => (
+              <li key={m.tag} className="moment">
+                <span className="moment-icon">{m.icon}</span>
+                <div style={{ display: "flex", flexDirection: "column", gap: 6, minWidth: 0 }}>
+                  <span className="eyebrow" style={{ fontSize: 10, letterSpacing: "0.22em" }}>
+                    {m.tag}
+                  </span>
+                  <h3
+                    style={{
+                      margin: 0,
+                      fontFamily: "var(--serif)",
+                      fontWeight: 500,
+                      fontSize: 24,
+                      lineHeight: 1.15,
+                      color: "#FFFFFF",
+                    }}
+                  >
+                    {m.title}
+                  </h3>
+                  <p style={{ margin: 0, fontSize: 13, lineHeight: 1.6, color: "#C9D4E8" }}>{m.text}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
         </div>
-      </div>
+      </section>
 
       {/* WHY */}
       <section

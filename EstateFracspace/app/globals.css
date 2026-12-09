@@ -342,32 +342,69 @@ button:disabled {
   animation: v6pulse 2.2s ease-in-out infinite;
 }
 
-/* ---------- Marquee ---------- */
+/* ---------- Moments ---------- */
 
-@keyframes v4marquee {
-  from {
-    transform: translateX(0);
-  }
-  to {
-    transform: translateX(-50%);
-  }
+.moments-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
 }
 
-.v4-marquee {
-  animation: v4marquee 30s linear infinite;
+.moment {
+  display: flex;
+  gap: 18px;
+  align-items: flex-start;
+  padding: 4px 28px;
+  border-left: 1px solid rgba(157, 187, 255, 0.14);
 }
 
-.marquee-outline {
-  color: transparent;
-  -webkit-text-stroke: 1.5px #9dbbff;
+.moment:first-child {
+  border-left: none;
+  padding-left: 0;
 }
 
-.marquee-sep {
+.moment-icon {
   flex: none;
-  width: 0.22em;
-  height: 0.22em;
-  border: 1.5px solid #9dbbff;
-  transform: rotate(45deg);
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid rgba(157, 187, 255, 0.28);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #e6ecf5;
+}
+
+@media (max-width: 1000px) {
+  .moments-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 36px;
+  }
+
+  .moment:nth-child(odd) {
+    border-left: none;
+    padding-left: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .moments-grid {
+    grid-template-columns: 1fr;
+    row-gap: 0;
+  }
+
+  .moment {
+    border-left: none;
+    padding: 22px 0;
+    border-top: 1px solid rgba(157, 187, 255, 0.14);
+  }
+
+  .moment:first-child {
+    border-top: none;
+    padding-top: 0;
+  }
 }
 
 /* ---------- Zoom images ---------- */
@@ -649,7 +686,6 @@ details[open] .faq-plus {
     scroll-behavior: auto;
   }
 
-  .v4-marquee,
   .v6-spin,
   .v6-spin-slow,
   .v6-bob,
