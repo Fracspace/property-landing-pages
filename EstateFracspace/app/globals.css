@@ -362,6 +362,14 @@ button:disabled {
   -webkit-text-stroke: 1.5px #9dbbff;
 }
 
+.marquee-sep {
+  flex: none;
+  width: 0.22em;
+  height: 0.22em;
+  border: 1.5px solid #9dbbff;
+  transform: rotate(45deg);
+}
+
 /* ---------- Zoom images ---------- */
 
 .zoom img {

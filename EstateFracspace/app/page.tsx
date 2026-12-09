@@ -164,7 +164,8 @@ const RING_DOTS = Array.from({ length: TOTAL_FRACS }, (_, i) => {
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
-const MARQUEE_WORDS = ["LIVE", "HOST", "✦", "STAY", "EARN", "✦", "OWN", "SHARE", "✦"];
+const MARQUEE_SEP = "sep";
+const MARQUEE_WORDS = ["OWN", "STAY", MARQUEE_SEP, "EARN", "RELAX", MARQUEE_SEP, "HOST", "ENJOY", MARQUEE_SEP];
 
 export default function HomePage() {
   return (
@@ -388,10 +389,8 @@ export default function HomePage() {
           }}
         >
           {[...MARQUEE_WORDS, ...MARQUEE_WORDS].map((word, i) =>
-            word === "✦" ? (
-              <span key={i} style={{ color: "#4C7DFF" }}>
-                ✦
-              </span>
+            word === MARQUEE_SEP ? (
+              <span key={i} className="marquee-sep" />
             ) : (
               <span
                 key={i}
